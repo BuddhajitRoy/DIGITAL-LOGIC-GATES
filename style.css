@@ -1,0 +1,171 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #121212; /* Dark professional background */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Input Container */
+.container {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    background: #222;
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.5);
+}
+
+/* Navigation List */
+#list ul {
+    list-style: none;
+}
+
+#list > ul > li {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+#list ul li ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* Button Styling */
+#list ul li ul li {
+    padding: 12px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.05);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+#list ul li ul li:hover {
+    background: BLUE;
+    color: rgb(0, 255, 76);
+    transform: translateY(-3px);
+}
+
+/* Special styling for Refresh */
+#list ul li ul li:last-child {
+    border-color: #ff4d4d;
+    color: #ff4d4d;
+}
+
+#list ul li ul li:last-child:hover {
+    background: #ff4d4d;
+    color: red;
+}
+
+/* Output Areas */
+#imgdiv {
+    position: relative;
+    margin-top: 40px;
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+}
+
+#table-cont {
+    margin-top: 30px;
+    width: 100%;
+    max-width: 800px;
+    visibility: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: red;
+    color: blue;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+td {
+    padding: 15px;
+    border: 1px solid blue;
+    text-align: center;
+}
+/* Special styling for Refresh */
+#list ul li ul li:last-child {
+    border-color: #ffffff; /* White border */
+    color: #ffffff;        /* White text */
+    font-weight: bold;     /* Bold text */
+    background: rgba(255, 255, 255, 0.1); /* Slight white tint */
+}
+
+#list ul li ul li:last-child:hover {
+    background: #ffffff;   /* Solid white background on hover */
+    color: #121212;        /* Dark text color for contrast on hover */
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3); /* Soft white glow */
+}
+/* Styling for the 3 binary display boxes on the gate image */
+#imgdiv div h4 {
+    color: black !important; /* Forces the binary numbers to be black */
+    font-weight: bold;       /* Makes them easier to read */
+    margin: 0;
+    padding: 0;
+}
+
+/* Optional: ensure the boxes have a solid background so black is visible */
+#imgdiv div {
+    background-color: white !important; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px; /* Makes the boxes look cleaner */
+}
+/* Styling for the 3 binary labels on the gate image */
+#imgdiv div {
+    background-color: white !important; /* Solid background so black text shows */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.5); /* Makes boxes pop */
+}
+
+#imgdiv div h4 {
+    color: black !important; /* Forces text to be black */
+    font-family: 'Courier New', Courier, monospace; /* Digital look */
+    font-weight: bold;
+    font-size: 1.1rem;
+}
